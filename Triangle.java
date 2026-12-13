@@ -9,8 +9,8 @@ public class Triangle extends Shape {
                      double s2){
         setBase(base);
         setHeight(height);
-        setS1(s1);
-        setS2(s2);
+        // setS1(s1);
+        // setS2(s2);
     }
     public Triangle (double base, double height, double s1,
                      double s2,String color ,boolean filled){
