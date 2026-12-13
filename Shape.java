@@ -2,8 +2,8 @@ public abstract class Shape {
     private String color;
     private boolean filled;
     public Shape() {
-        setColor("green");
-        setFilled(true);
+        // setColor("green");
+        // setFilled(true);
     }
     public Shape(String color, boolean filled) {
         setColor(color);
