@@ -1,8 +1,8 @@
 public class Triangle extends Shape {
     private double base;
     private double height;
-    private double s1;
-    private double s2;
+    // private double s1;
+    // private double s2;
 
     public Triangle (){}
     public Triangle (double base, double height, double s1,
@@ -17,8 +17,8 @@ public class Triangle extends Shape {
         super(color,filled);
         setBase(base);
         setHeight(height);
-        setS1(s1);
-        setS2(s2);
+        // setS1(s1);
+        // setS2(s2);
     }
     //setter
     public void setBase(double base){
@@ -27,12 +27,12 @@ public class Triangle extends Shape {
     public void setHeight(double height){
         this.height=height;
     }
-    public void setS1(double s1) {
-        this.s1 = s1;
-    }
-    public void setS2(double s2) {
-        this.s2 = s2;
-    }
+    // public void setS1(double s1) {
+    //     this.s1 = s1;
+    // }
+    // public void setS2(double s2) {
+    //     this.s2 = s2;
+    // }
     //getter
     public double getBase(){
         return base;
@@ -40,12 +40,12 @@ public class Triangle extends Shape {
     public double getHeight() {
         return height;
     }
-    public double getS1() {
-        return s1;
-    }
-    public double getS2() {
-        return s2;
-    }
+    // public double getS1() {
+    //     return s1;
+    // }
+    // public double getS2() {
+    //     return s2;
+    // }
 
     //method
     @Override
@@ -54,7 +54,7 @@ public class Triangle extends Shape {
     }
     @Override
     public double calculateCircumference() {
-        return s1+s2+base;
+        return 3*base;
     }
     public String toString(){
         return "A Triangle with base = "+base+" and height = "
